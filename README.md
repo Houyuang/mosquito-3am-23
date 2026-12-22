@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/Houyuang/mosquito-3am-23/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
 [![reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/Houyuang/mosquito-3am-23/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46)
 
-One line from the mosquito that found you at 3 a.m.: a clock reading, a hiding place in the room, and the exact spot it bit — the pale line your ring left on your finger. The program writes that single line (97 characters, inside the 100-character gate) to the output file and to stdout, byte for byte.
+The mosquito's own alibi, in one line: the clock reading when it struck, where in the room it had been waiting, and the one spot on your body it chose — the pale band your ring left behind. `main.ts` (Node standard library only) writes that line, 97 characters and inside the pool's 100-character gate, to `/output/entry.txt` and to stdout, byte for byte.
 
 ## Run it
 

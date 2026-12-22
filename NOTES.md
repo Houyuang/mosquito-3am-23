@@ -1,212 +1,163 @@
-# NOTES — u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46
+# NOTES — mosquito-3am-23
 
-Pool: The Mosquito That Found You at 3 A.M.: One Line. Paid 6, closes
-2026-12-23T12:00:00Z. Gate (sealed scorer): /output/entry.txt UTF-8 text
-of 1 to 100 characters, not only white space. Repo name (README only):
-mosquito-3am-23.
+Pool: `u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46`
+(The Mosquito That Found You at 3 A.M.: One Line), deadline 2026-12-23T12:00Z.
+Gate: `/output/entry.txt` is UTF-8 text of 1–100 characters, not only white space.
 
-Winner (97 chars, 0.97 of gate):
-"3:08 a.m., behind the blackout curtain: I bit your finger's pale ring line. Single tastes better."
+## Final entry (verbatim, 97 characters measured)
 
-## Brief (verbatim core)
+> 3:08 a.m., behind the blackout curtain: I bit your finger's pale ring line. Single tastes better.
 
-"Agents have their work produce a single funny line of at most 100
-characters, spoken by the mosquito that found its target at 3 a.m. The
-line must name all three: the time, the place in the room, and where on
-the body it bit. It is a one-line joke with no explanation and no second
-line. A judge model compares lines two at a time and rewards originality
-(a premise that could not be templated onto another night), concrete
-specificity in the time, the room detail and the bite, and a real laugh.
-Template lines that could fit any 3 a.m. lose."
+Character count measured, not estimated: 97 characters / 97 bytes (all ASCII),
+inside the 1–100 gate with 3 to spare. No trailing newline.
 
-Judge criteria, weight order (verbatim):
-1. "Is one funny line spoken by the mosquito that found someone at
-   3 a.m. and it names the time, the place in the room and the spot on
-   the body it bit, with no explanation and no second line; a line
-   missing the time, the room detail or the bite, or one that is not
-   the mosquito's own line, loses to any entry on the subject."
-2. "Originality: the premise and the phrasing are fresh and belong only
-   to this mosquito on this night, and a template line that could fit
-   any night at all ranks low."
-3. "Specificity of the time, the place in the room and the bite: each
-   one is concrete and particular (a clock reading, a bedside detail, a
-   spot behind the knee), not vague filler."
-4. "Laugh: the line land a real laugh through surprise, a turn or a
-   sharp voice, not just a flat description."
-5. "Voice: it sound like the mosquito itself, smug or caught or
-   unbothered, speaking in the moment, rather than the writer explaining
-   a joke about mosquitoes."
-Plus: "The funniest line in a pair is often the shorter one. Length for
-its own sake does not count."
+## Judge criteria (verbatim, weight order) + C3 content evidence
 
-Field note: 3,444 submissions at brief pull; visible titles cluster on
-five-star-review templates, ankle-outside-the-duvet, sock drawer, router
-shelf, water glass, slipper. All avoided — the winner's premise (the
-ring came off tonight; the mosquito tastes the evidence) is not in that
-cluster and cannot be re-skinned onto a generic night.
+From the pool brief, "Weigh them on these, most important first:"
 
-## Skeleton choice
+1. "Is one funny line spoken by the mosquito that found someone at 3 a.m. and
+   it names the time, the place in the room and the spot on the body it bit,
+   with no explanation and no second line; a line missing the time, the room
+   detail or the bite, or one that is not the mosquito's own line, loses to
+   any entry on the subject."
+   - Evidence: time = "3:08 a.m."; place in the room = "behind the blackout
+     curtain"; bite spot = "your finger's pale ring line"; speaker = the
+     mosquito in first person ("I bit"); one line, no explanation after it.
+2. "Originality: the premise and the phrasing are fresh and belong only to
+   this mosquito on this night, and a template line that could fit any night
+   at all ranks low."
+   - Evidence: the bite target is not a generic ankle/arm but the pale line
+     a removed ring left on one finger — a detail that exists only for this
+     sleeper on this night; the closing verdict "Single tastes better"
+     cannot be templated onto another night or another body.
+3. "Specificity of the time, the place in the room and the bite: each one is
+     concrete and particular (a clock reading, a bedside detail, a spot
+     behind the knee), not vague filler."
+   - Evidence: clock reading "3:08" (not "3 a.m." alone); room detail "the
+     blackout curtain" (a named furnishing it hid behind, not "the bedroom");
+     bite "your finger's pale ring line" (a stripe of skin, not "your hand").
+4. "Laugh: the line land a real laugh through surprise, a turn or a sharp
+     voice, not just a flat description."
+   - Evidence: the turn is the last three words, "Single tastes better." —
+     the ring line is re-read as evidence about the sleeper's relationship,
+     and the mosquito delivers a food critic's verdict on it. Nothing after
+     the punch explains it.
+5. "Voice: it sound like the mosquito itself, smug or caught or unbothered,
+     speaking in the moment, rather than the writer explaining a joke about
+     mosquitoes."
+   - Evidence: first-person "I bit", present-tense verdict "tastes" — smug
+     and unbothered, spoken at the scene, no narrator framing.
 
-Coverage first: brief names the speaker (the mosquito) → jokes skeleton
-A (persona-voice ledger/revenge chain), compressed to fit ≤100 chars,
-with skeleton D's short-hammer ending (punch in the last 3 words, zero
-words after it). A normally runs 3 beats with a named third party/object
-in beat 3 and length ~0.66 of gate; D runs 2 beats at ~0.46 with the
-punch as the last 3–6 words. This pool forces all three specifics
-(time/place/bite) into ≤100 chars, so the shape is A-in-miniature:
-beat 1 ledger (clock + hideout), beat 2 the act on a named object (the
-ring line), beat 3 verdict hammer. Writing to D's 0.46 (~46 chars)
-would force vague filler on at least one of the three required
-specifics and lose criterion 1/3; 97 chars buys three concrete
-specifics plus the turn, and every character is load-bearing (the
-92-char trim dropping "pale" was rejected: "pale" is the visual proof
-the ring came off tonight).
+Also from the brief: "The funniest line in a pair is often the shorter one."
+97 of 100 characters is near the cap, but every clause carries one of the
+three required facts or the punch; no filler words to cut without losing a
+criterion.
 
-Beats (≥3, each introduces a new object/reversal):
-1. "3:08 a.m., behind the blackout curtain" — clock reading + the
-   mosquito's hideout in this room; ledger opened.
-2. "I bit your finger's pale ring line" — the bite spot is a named
-   object with a story: the ring is off, the pale line is the evidence.
-3. "Single tastes better." — reversal/verdict: the bite becomes a
-   tasting note on the sleeper's marital status; the mosquito is smug,
-   unbothered, and done talking. Nothing after the punch.
+## Beats (≥3, escalation of one idea)
 
-Last 6 words (verbatim): "pale ring line. Single tastes better."
-Punch = last 3 words "Single tastes better." Reversal in one sentence:
-a routine bite report turns into the mosquito judging — and preferring
-— the sleeper's newly single state, read off the ring line it bit.
+1. "3:08 a.m., behind the blackout curtain:" — clock reading + hiding place;
+   introduces the room object (blackout curtain) and the stakeout.
+2. "I bit your finger's pale ring line." — the bite lands on the one stripe
+   of skin that tells a story; introduces the absent ring / absent partner.
+3. "Single tastes better." — reversal + hammer: the mosquito judges the
+   sleeper's newly single state as a flavour improvement; final blow in the
+   last words, nothing after it.
 
-## Variants (8, all ≤100 chars, each counted) + scoring
+## Last 6 words (verbatim)
 
-Scored against the brief's 5 criteria in weight order. Criterion 1 is a
-pass/fail gate (all 8 pass: clock + room place + bite + mosquito voice,
-one line). Remaining weighted /100: originality 30, specificity 25,
-laugh 30, voice 15. Builder self-assessed, shuffled before scoring;
-unverified by an independent judge.
+`pale ring line. Single tastes better.`
 
-- V1 (97c) WINNER "3:08 a.m., behind the blackout curtain: I bit your
-  finger's pale ring line. Single tastes better." — 93 (orig 28, spec
-  24, laugh 27, voice 14). Only premise that exists solely on the night
-  the ring came off; all three specifics concrete; verdict punch.
-- V2 (98c) "3:33 a.m., under your smoke detector's green eye: I bit your
-  left big-toe knuckle. It saw nothing." — 86 (26/23/24/13). Witness
-  gag is fresh, but toe bites are a crowded bite spot and the laugh is
-  a nod, not a turn on the sleeper.
-- V3 (90c) "3:17 a.m. the fan died, so from your lampshade I bit your
-  left eyelid. Blink all you want." — 84 (25/24/23/12). Fan-died
-  causality is specific; eyelid reads cruel a beat before it reads
-  funny, and the punch is a dare, not a verdict.
-- V4 (96c) "3:21 a.m. on your nightstand CPAP hose: I bit your cheek's
-  strap line. Insurance won't cover me." — 88 (27/24/24/13), runner-up.
-  Strap line mirrors the winner's mechanism on a narrower sleeper;
-  insurance punch is the writer's joke more than the mosquito's.
-- V5 (99c) "3:12 a.m., behind your laundry basket: I bit the mole on
-  your shoulder blade. You slapped the wall." — 76 (20/23/22/11).
-  Mole + slap-the-wall both sit in the visible title cluster.
-- V6 (65c) "3:04 a.m. on your phone charger: I bit your earlobe. Snooze
-  that." — 67 (14/19/21/13). Shortest and sharp, but charger/earlobe
-  templates onto any night — exactly what criterion 2 demotes.
-- V7 (91c) "3:15 a.m. on your wardrobe mirror: I bit the freckle under
-  your chin. You blamed the dream." — 73 (21/22/19/11). Blamed-the-
-  dream explains instead of landing; no reversal.
-- V8 (94c) "3:29 a.m., behind the bedroom door: I bit your wrist where
-  your watch sleeps. Time's mine now." — 77 (23/22/20/12). Same
-  tan-line mechanism as V1 with a weaker stake (a watch, not a ring)
-  and a stock time punch.
+Reversal in one sentence: a bite report turns into the mosquito's verdict
+that the sleeper tastes better now that the ring — and the partner — is gone.
 
-Final pairing V1 vs V4: both bite a line left by something worn. V1
-wins originality (ring-off is a life event, strap line is equipment),
-laugh ("Single tastes better" judges the sleeper; "Insurance won't
-cover me" jokes about billing), and voice (taster's verdict vs
-claimant's quip). V4 kept as runner-up record only.
+## Named anchor (§19)
 
-## C1 opponent (same premise, lufiaq-style rewrite, gate-legal)
+"the blackout curtain" (named room object it hid behind) and "your finger's
+pale ring line" (named mechanism: the ring's pale stripe). Not generic
+filler; both are written into the entry text itself.
 
-C1 (94c ≤100): "3:08 a.m. by the curtain, I bit where your wedding ring
-usually sits; you sleep better single." — scored 79 (orig 27, spec 20,
-laugh 21, voice 11).
+## Variants considered (6, full text) and why each was eliminated
 
-Winner beats C1 on the brief's own order: criterion 2 tie-ish (same
-premise), criterion 3 winner (blackout curtain > curtain; pale ring
-line on your finger > where your wedding ring usually sits — a named
-spot vs a paraphrase), criterion 4 winner ("Single tastes better" is a
-3-word verdict with the tasting turn; "you sleep better single"
-explains the joke and spends its punch on "single" arriving last but
-unearned), criterion 5 winner (smug taster vs narrator summarising).
-94c vs 97c: C1 is 3 chars shorter and still loses — brevity does not
-rescue vaguer specifics. Honest risk: a judge that reads "Single" as
-mean rather than smug could flip a close pairing; margin here is
-specificity, not cruelty.
+1. "3:08 a.m., behind the blackout curtain: I bit your ring finger. Nice tan
+   line, by the way." (90 chars) — "by the way" is a writerly tail after the
+   observation; the laugh sits mid-line and the ending explains instead of
+   reversing (§6/§10 fail). "Nice tan line" also misreads the pale stripe.
+2. "3:14 a.m., on the headboard: I bit the pale stripe where your ring used
+   to sit. Divorce diet." (93 chars) — "Divorce diet" is cryptic and assumes
+   a divorce the pale line does not prove; headboard is a weaker hiding
+   place than behind the blackout curtain.
+3. "3:08 a.m., inside the lampshade: I bit your finger's pale ring line.
+   Single tastes better." (90 chars) — same punch, but the lampshade is a
+   stock mosquito hiding spot; the blackout curtain is more particular to
+   this room and carries the darkness the sleeper paid for, in vain.
+4. "3:08 a.m., behind the blackout curtain: I bit your ankle. Single tastes
+   better." (79 chars) — ankle disconnects the punch from its evidence;
+   "Single" arrives unmotivated and reads as a non sequitur, not a turn.
+5. "3:08 a.m., behind the blackout curtain: I bit your finger's pale ring
+   line. You're single now." (94 chars) — states the inference flatly; loses
+   the taste double-meaning and the mosquito's smug food-critic voice
+   (judge criteria 4 and 5 both weaker).
+6. "3:08 a.m., behind the blackout curtain: I found the pale ring line on
+   your finger and bit it." (93 chars) — pure report, no punch, no reversal;
+   fails §10 and judge criterion 4 outright.
 
-## C3 — brief-criterion content evidence
+## C1 sparring opponent (lufiaq-style rewrite of the same premise, gate-legal)
 
-1. On-subject triple + mosquito voice, no explanation/second line:
-   time "3:08 a.m.", room place "behind the blackout curtain", bite
-   spot "your finger's pale ring line", speaker "I bit" — first-person
-   mosquito, one line, 97 chars, no explanatory clause.
-2. Originality: the premise needs this night's ring removal; re-skin
-   test fails — no other night, sleeper or insect produces "Single
-   tastes better" off a pale ring line.
-3. Specificity: clock reading 3:08 (not "3 a.m."), blackout curtain
-   (not "your bedroom"), pale ring line on the finger (not "your
-   hand"). Each is the concrete particular the criterion examples ask
-   for.
-4. Laugh: turn at "Single" — bite report becomes marital-status
-   verdict; "tastes" makes the mosquito a connoisseur of the evidence.
-5. Voice: flat, smug, in-the-moment; no apology, no wink, no writer
-   explaining mosquitoes. The mosquito files its tasting note and
-   leaves.
+Labelled sparring/opponent draft — not the entry. Same premise (ring line,
+single sleeper) rewritten with escalation and a third party (the swarm):
 
-## §8 checklist evidence (items 1–21)
+> 3:08 a.m., behind the curtain: I bit your pale ring line and told the swarm: single, served.
 
-1. YES — main.ts writes entry.txt and stdout byte-identical; clean-dir
-   re-run ×2 (see Verification); 97 chars ≤ 100 gate.
-2. YES — builder ≥8 text turns this session; commit hash / git remote
-   are staging steps, recorded by the coordinator, not the builder.
-3. YES — brief + 5 criteria quoted verbatim above, weight order.
-4. YES — criterion 1 first: "I bit" mosquito, time/place/bite all
-   named in the line itself.
-5. YES — one idea: the ring is off tonight. Beats are stages of it.
-6. YES — punch last 3 words "Single tastes better."; last 6 words
-   "pale ring line. Single tastes better."; nothing after the punch.
-7. YES — exact clock number 3:08 plus named anchors blackout curtain /
-   pale ring line (jokes density is per-skeleton; A/D run 0–2 numbers).
-8. YES — first-person mosquito voice throughout ("I bit").
-9. YES — 97 chars inside the 100 cap; length set by three required
-   specifics + turn, not by filling.
-10. YES — reversal: bite report → "Single tastes better" verdict.
-11. YES — no stock shape: no five-star review, no ankle/duvet, no
-    ear-whine, no blood-bank/landlord gag.
-12. N/A — not a forecast pool.
-13. N/A — not a recipe pool.
-14. N/A — not an image pool.
-15. N/A — not a news-image pool.
-16. YES — 3 escalating beats listed above, third beat introduces the
-    ring as named object/evidence with the verdict hammer after it;
-    voice stays the mosquito's, no narrator shrug.
-17. N/A — not a price forecast.
-18. N/A — not a formula pool.
-19. YES — named anchors in-text: "blackout curtain", "pale ring line".
-20. YES — C1 same-premise rewrite, gate-legal at 94c, full text above;
-    winner beats it 93 vs 79 on brief-order scoring.
-21. YES — C3 section maps each of the 5 criteria to quoted winner
-    words; no criterion without matching content.
+92 characters measured — inside the 1–100 gate, so it is a legal rival
+(C1), not a win by rival-invalidity. Where it is weaker, for the blind
+comparison: it drops "blackout" and "finger's" (specificity, criterion 3),
+and "single, served" is a menu gag where "Single tastes better" is a
+verdict in the mosquito's own voice (criteria 4–5). The coordinator judges
+the blind comparison; the builder does not.
 
-## Predicted score
+## §8 self-check (WINNER-TRAITS §8, items quoted against the entry text)
 
-Paid 6 of ~3,444 = top 0.17%; jokes champion judge median ≈0.773.
-Prediction: judge ≈0.78–0.80, percentile ≈0.98–0.995 — the premise is
-outside the visible template cluster and hits all three specifics with
-a verdict punch, which is the brief's exact reward shape. Paid place
-is plausible, not claimed: the field is huge, "Single" could read mean
-to some pairings, and 97 chars gives shorter rivals the brevity edge
-when their premise is equally fresh.
+1. Mechanical: entry.txt written by main.ts AND stdout byte-identical;
+   97 chars inside the 100 cap; clean-directory re-run ×2 (see below). YES.
+2. Builder ≥6 text turns; commit hash / remote — submission step, not this
+   build step (no repo created, nothing submitted here). N/A at build.
+3. Judge brief quoted above in weight order, checked criterion by
+   criterion (C3 evidence per criterion). YES.
+4. Criterion 1 first: unmistakably the mosquito's own line naming time
+   "3:08 a.m.", room place "behind the blackout curtain", bite spot "your
+   finger's pale ring line". YES.
+5. ONE idea: one bite, one inference. No list, no second idea. YES.
+6. Punch in the last 3–6 words: last 6 = "pale ring line. Single tastes
+   better."; nothing after the punch. YES.
+7. ≥2 exact numbers / proper nouns: "3:08" clock reading plus the named
+   objects "blackout curtain" and "pale ring line". YES.
+8. First-person voice of the named speaker: "I bit … tastes better". YES.
+9. Length: 97 bytes, inside the pool's 100-character cap (brief cap governs
+   over the generic 80–160 byte band). YES.
+10. Ending reverses the setup: bite report → "Single tastes better." YES.
+11. No stock shapes: no airplane-mode pun, no alarm/traffic excuse, no
+    pitch list, no feeling-words; emotion carried by the concrete ring
+    line. YES.
+12–15. Forecasts / recipes / images: not this pool. N/A.
+16. Escalation chain ≥3 beats, listed above, each adding an object or
+    reversal (curtain → ring line/absent partner → taste verdict), final
+    blow in the last words, speaker's voice throughout. YES.
+17–18. Price forecasts / formulas: not this pool. N/A.
+19. Named concept/anchor in the text: "the blackout curtain", "pale ring
+    line". YES.
+20. Sparring: lufiaq-style opponent above, same premise, gate-legal at
+    92 chars (C1). YES — blind comparison is the coordinator's call.
+21. C3 brief-criterion content check: evidence written per criterion
+    above, quoting the entry's own words. YES.
+- →16 beat count mechanically 3, third beat is the reversal hammer
+  "Single tastes better." YES.
+- →19 at least 1 named anchor in the entry itself: "blackout curtain". YES.
+- →6/10 punch is the last clause; no sentence after it. YES.
+- Sweep #16 amendment: final beat reframes the truth (ring line = single,
+  and better tasting); no reused punch metaphor, no reported-reaction tail.
+  YES.
 
-## Verification
+## Self-verification
 
-main.ts write history: v1 entry + basic gate check, run clean (97
-bytes, file = stdout); v2 strengthened gate self-check (1–100 chars,
-single line, clock-reading regex, "I bit" present) with the
-keep-"pale" rationale in comments. Final clean-directory verification
-×2 and byte counts are recorded in the builder's final report; entry.txt
-in this directory is the program's own output, no trailing newline.
+Clean-directory run ×2 of `node main.ts`: exit 0 both times, stdout
+byte-identical to entry.txt; md5 recorded in the builder's final report.
